@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Propaga Visual</title>
+  <meta name="description" content="Comunicação visual com impressão premium. Identidade visual, materiais gráficos, sinalização, adesivos e mais." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top">
+        <img src="assets/logo.png" alt="Propaga Visual" class="brand__logo" />
+      </a>
+
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn--outline" target="_blank"
+         href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20na%20Propaga%20Visual.">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Sua Marca com a melhor Impressão</h1>
+          <p>
+            Comunicação visual com acabamento premium: adesivos, sinalização, fachadas,
+            materiais gráficos e design para sua marca se destacar.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#portfolio">Ver Portfólio</a>
+            <a class="btn btn--outline" target="_blank"
+               href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20na%20Propaga%20Visual.">
+              Entre em Contato
+            </a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/hero.jpg" alt="Trabalhos Propaga Visual" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE / NÚMEROS -->
+    <section class="section">
+      <div class="container">
+        <h2>Criatividade que Comunica</h2>
+        <p class="lead">
+          Somos especialistas em comunicação visual com mais de 10 anos de experiência no mercado.
+          Nossa missão é criar identidades visuais marcantes que conectam marcas aos seus públicos.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><strong>480+</strong><span>Clientes Satisfeitos</span></div>
+          <div class="stat"><strong>2960+</strong><span>Projetos Entregues</span></div>
+          <div class="stat"><strong>10+</strong><span>Anos de Experiência</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section section--alt" id="servicos">
+      <div class="container">
+        <h2>Oferecemos soluções completas em comunicação visual</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Identidade Visual</h3>
+            <p>Criação de logos, paleta de cores, tipografia e manual de marca.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+
+          <article class="card">
+            <h3>Material Gráfico</h3>
+            <p>Cartões, folders, banners, flyers e materiais impressos.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+
+          <article class="card">
+            <h3>Sinalização</h3>
+            <p>Placas, letreiros, adesivos e comunicação visual externa.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+
+          <article class="card">
+            <h3>Embalagens</h3>
+            <p>Design de embalagens criativas que valorizam seu produto.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+
+          <article class="card">
+            <h3>Adesivos</h3>
+            <p>Recorte, impressão digital/UV, vitrines, paredes e superfícies.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+
+          <article class="card">
+            <h3>Design Digital</h3>
+            <p>Posts para redes sociais, banners e artes digitais.</p>
+            <a class="link" target="_blank" href="https://wa.me/55SEUNUMEROAQUI">Saiba mais</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <h2>Conheça alguns dos nossos trabalhos</h2>
+
+        <div class="gallery">
+          <figure class="shot"><img src="assets/p1.jpg" alt="Placa PVC Expandido" /><figcaption>Placa de PVC Expandido</figcaption></figure>
+          <figure class="shot"><img src="assets/p2.jpg" alt="Adesivo em recorte" /><figcaption>Adesivos em Recorte</figcaption></figure>
+          <figure class="shot"><img src="assets/p3.jpg" alt="Adesivos para displays" /><figcaption>Adesivos para Displays</figcaption></figure>
+          <figure class="shot"><img src="assets/p4.jpg" alt="Fachadas" /><figcaption>Fachadas</figcaption></figure>
+          <figure class="shot"><img src="assets/p5.jpg" alt="Envelopamento de frotas" /><figcaption>Envelopamento de Frotas</figcaption></figure>
+          <figure class="shot"><img src="assets/p6.jpg" alt="Adesivos ambientes" /><figcaption>Adesivos para qualquer ambiente</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTES / INSTA -->
+    <section class="section section--alt" id="clientes">
+      <div class="container">
+        <h2>Nos siga no Instagram e fique por dentro das novidades!</h2>
+        <a class="btn" target="_blank" href="https://www.instagram.com/SEUINSTAGRAM/">Clique aqui</a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato">
+      <div class="container contact">
+        <div>
+          <h2>Contato</h2>
+          <p>Vamos conversar sobre seu próximo projeto? Estamos prontos para ajudar!</p>
+          <p><strong>Email:</strong> atendimento@propagavisual.com.br</p>
+          <p><strong>Telefone:</strong> 11 99828-2203</p>
+        </div>
+
+        <!-- Formulário (opcional). Para funcionar, troque action por Formspree -->
+        <form class="form" action="#" method="POST">
+          <label>Nome <input name="name" required /></label>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Mensagem <textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Enviar</button>
+          <small class="hint">Para o formulário enviar de verdade, eu te passo um link gratuito (Formspree) ou usamos Netlify.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Propaga Visual</span>
+      <a class="link" target="_blank"
+         href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20na%20Propaga%20Visual.">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <a class="whats" target="_blank"
+     href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%21%20Quero%20um%20or%C3%A7amento%20na%20Propaga%20Visual.">
+    WhatsApp
+  </a>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
